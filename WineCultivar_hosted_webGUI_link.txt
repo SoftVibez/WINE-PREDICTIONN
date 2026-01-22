@@ -1,0 +1,6 @@
+Name: Ogundele Emmanuel
+Matric Number: 23CG034110
+Machine Learning Algorithm Used: Random Forest Classifier
+Model Persistence Method: Pickle
+Live URL: 
+GitHub Repository: 
